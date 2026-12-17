@@ -1,1125 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Aron Mondragon – Video Editor & Performance Marketing Specialist</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link rel="canonical" href="https://aronmondragon.com/" />
-
-    <!-- Primary SEO meta -->
-    <meta name="description" content="Aron Mondragon is a video editor and performance marketing specialist helping brands and creators grow through high-retention ads, YouTube storytelling, and short-form content. View long-form edits, short-form ads, and get in touch for 2026 projects.">
-
-    <!-- Favicon -->
-    <link rel="icon" href="AMLogo.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="AMLogo.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Aron Mondragon – Video Editor & Performance Marketing Specialist">
-    <meta property="og:description" content="Portfolio of video editor Aron Mondragon, specializing in performance marketing, high-retention ads, YouTube videos, and short-form content for growth-focused brands and creators.">
-    <meta property="og:url" content="https://aronmondragon.com/">
-    <meta property="og:image" content="https://aronmondragon.com/AronPic2.png">
-    <meta property="og:site_name" content="Aron Mondragon Portfolio">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Aron Mondragon – Video Editor & Performance Marketing Specialist">
-    <meta name="twitter:description" content="See the work of video editor Aron Mondragon: performance-driven ads, YouTube edits, and short-form content. Available for 2026 projects.">
-    <meta name="twitter:image" content="https://aronmondragon.com/AronPic2.png">
-    <meta name="twitter:site" content="@mondieedits">
-
-    <!-- Schema.org Person JSON-LD -->
-    <script type="application/ld+json">
-    {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Aron Mondragon",
-    "jobTitle": "Video Editor & Performance Marketing Specialist",
-    "url": "https://aronmondragon.com/",
-    "image": "https://aronmondragon.com/AronPic2.png",
-    "sameAs": [
-        "https://x.com/mondieedits",
-        "https://www.linkedin.com/in/jamondragon/",
-        "https://www.instagram.com/mondiearon/"
-    ]
-    }
-    </script>
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        background: '#000000',
-                        accent: '#aafb09', // Neon green
-                        surface: '#0f0f0f',
-                        subtle: '#1a1a1a'
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
-                    },
-                    spacing: {
-                        '128': '32rem',
-                    }
-                }
-            }
-        }
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-    <style>
-        body {
-            background-color: black;
-            color: #ffffff;
-            font-family: 'Inter', sans-serif;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        /* Smooth page transitions */
-        .page-view {
-            display: none;
-            animation: fadeIn 0.4s ease-out;
-            min-height: 80vh;
-        }
-        
-        .page-view.active {
-            display: block;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Clean scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #000;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #333;
-            border-radius: 0px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #555;
-        }
-
-        /* Utility for consistent focus states */
-        .focus-ring:focus {
-            outline: 2px solid #aafb09;
-            outline-offset: 2px;
-        }
-
-        /* Mobile touch improvements */
-        @media (max-width: 768px) {
-            .touch-target {
-                min-height: 44px;
-                min-width: 44px;
-            }
-        }
-
-        /* Reduce motion for performance on mobile */
-        @media (prefers-reduced-motion: reduce) {
-            .page-view {
-                animation: none;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aron Mondragon | AI Performance Creative Producer for DTC Brands</title>
+<meta name="description" content="Aron Mondragon produces AI video ads for 7-9 Figure DTC brands. Watch the 30-second reel and explore work for Bloomin and Herliefs.">
+<link rel="canonical" href="https://aronmondragon.com/">
+<meta name="theme-color" content="#080908">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aronmondragon.com/">
+<meta property="og:title" content="Aron Mondragon | AI Performance Creative Producer">
+<meta property="og:description" content="AI video ads for 7-9 Figure DTC brands. Watch my reel and explore full ads for Bloomin and Herliefs.">
+<meta property="og:image" content="https://aronmondragon.com/media/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@mondieedits">
+<meta name="twitter:title" content="Aron Mondragon | DTC Ad Creative">
+<meta name="twitter:description" content="AI video ads for 7-9 Figure DTC brands. Watch my reel and explore full ads for Bloomin and Herliefs.">
+<meta name="twitter:image" content="https://aronmondragon.com/media/share.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aron Mondragon","url":"https://aronmondragon.com/","jobTitle":"AI Performance Creative Producer","image":"https://aronmondragon.com/media/aron.webp","sameAs":["https://x.com/mondieedits","https://www.linkedin.com/in/jamondragon/","https://www.instagram.com/mondiearon/"]}</script>
+<link rel="preload" as="font" type="font/woff2" href="media/inter.woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;font-weight:400 900;font-display:swap;src:url("media/inter.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;font-display:swap;src:url("media/jetbrains.woff2") format("woff2")}
+*{box-sizing:border-box}
+:root{--green:#aafb09;--paper:#f7f8f4;--soft:#b1b4b0;--line:#282b28;--ink:#080908;color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--ink);color:var(--paper);font:16px/1.5 Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--green);outline-offset:5px}
+img,video{display:block;width:100%;height:auto}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:700;line-height:1.01;letter-spacing:-.058em;text-wrap:balance}
+p{color:var(--soft);line-height:1.6}em{color:var(--green);font-style:normal}
+.wrap{width:min(1216px,90%);margin:auto}
+header{position:sticky;top:0;z-index:3;background:#080908f5;border-bottom:1px solid var(--line)}
+header .wrap,.brand,nav,.actions,.row,.tools,footer .wrap,.social{display:flex;align-items:center}
+header .wrap,footer .wrap,.row{justify-content:space-between}
+header .wrap{height:80px}.brand{font-size:18px;font-weight:700;letter-spacing:-.05em;gap:13px}.brand img{width:64px}
+nav{gap:34px;font-size:14px;font-weight:500}nav a,.social a{padding:12px 0;color:#d5d7d2}nav a:hover,.social a:hover,.mail:hover{color:var(--green)}
+nav .outline{padding:10px 19px;border:1px solid #646662;color:white;border-radius:24px}
+#menu{display:none}
+.label,.time,.overline,.step{font:400 12px/1.45 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.105em}
+.label,.step{color:var(--green)}
+.hero{overflow:hidden;background:radial-gradient(ellipse 39% 70% at 79% 53%,#1b2512 0%,transparent 96%)}
+.hero .wrap{display:grid;grid-template-columns:54% 46%;align-items:center;min-height:clamp(552px,47vw,700px);padding-block:46px}
+.hero .label{display:flex;align-items:center;gap:12px}
+.hero .label:before{content:"";width:25px;height:2px;background:var(--green)}
+h1{font-size:clamp(52px,5.78vw,81px);margin:22px 0;line-height:1;letter-spacing:-.065em;text-wrap:initial}
+.hero p{font-size:clamp(17px,1.4vw,20px);max-width:490px;width:92%;letter-spacing:-.015em}
+.hero p strong{color:var(--paper);font-weight:600;white-space:nowrap}
+.actions{gap:26px;margin-top:32px;flex-wrap:wrap}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--green);color:#0a0c08;border-radius:40px;font-size:15px;letter-spacing:-.02em;font-weight:700;padding:16px 25px;min-height:52px}
+.cta:hover{background:var(--paper)}.cta:disabled{opacity:.65}
+.tri,.smallplay:before{content:"";display:block;width:0;height:0;border:solid transparent;border-width:7px 0 7px 11px;border-left-color:currentColor}
+.link{font-size:15px;font-weight:600;padding-block:12px}.link span,.outline span{color:var(--green);margin-left:5px}.link:hover{color:var(--green)}
+.showcase{display:flex;justify-content:center;align-items:center;width:100%}
+.deck{position:relative;display:block;width:clamp(241px,24vw,355px);aspect-ratio:9/16;overflow:hidden;border-radius:15px;background:#080907}
+.deck .main,.deck #preview{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;max-height:none;pointer-events:none}
+.deck #preview{opacity:0}
+.deck #preview.ready{opacity:1}
+.smallplay{border-radius:100%;display:grid;place-items:center;color:black;background:var(--green)}
+.watch:hover .smallplay{background:white}
+.strip{border-block:1px solid var(--line);padding:26px 0}
+.strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.strip span{color:var(--soft);font-size:11px}
+.strip img{display:block;object-fit:contain;max-width:100%;width:clamp(78px,8.6vw,119px);height:42px;filter:brightness(0) invert(1);opacity:.9}
+.strip .logo-herliefs{height:49px;filter:none;mix-blend-mode:screen}
+.strip .logo-rescue{filter:grayscale(1) invert(1) contrast(1.3);mix-blend-mode:screen}
+.strip .logo-dimo{filter:none;mix-blend-mode:screen;width:clamp(75px,7.3vw,98px)}
+.strip .logo-vk{height:44px}
+.block{padding-block:clamp(68px,7vw,104px);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(40px,4.65vw,66px);margin-top:16px}
+.row{gap:24px;align-items:flex-end;flex-wrap:wrap;margin-bottom:36px}
+.tools{gap:8px;flex-wrap:wrap}.tools button{font-size:14px;padding:11px 17px;border:1px solid #383b36;border-radius:26px}
+.tools button[aria-pressed=true]{background:var(--paper);color:var(--ink)}
+.tools button:hover{border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:38px 18px}
+.watch{text-align:left;width:100%}.thumb{display:block;position:relative;overflow:hidden;border-radius:14px;background:#131413}
+.thumb img{aspect-ratio:3/4;object-fit:cover;transition:transform .32s ease}.watch:hover img{transform:scale(1.035)}
+.smallplay{background:#fafafaef;position:absolute;bottom:14px;right:14px;width:40px;height:40px}.smallplay:before{margin-left:3px}
+.time{letter-spacing:0;position:absolute;bottom:16px;left:14px;padding:3px 7px;background:#090909db;border-radius:5px}
+.watch strong{display:block;font-size:clamp(19px,1.65vw,25px);letter-spacing:-.04em;margin:12px 0 2px}.meta{font-size:14px;color:var(--soft)}
+.about,.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:8%;align-items:center}
+.about p,.contact p{margin-top:22px;max-width:540px;font-size:18px}
+.process{display:grid;grid-template-columns:repeat(3,1fr);gap:38px;margin-top:52px}.process div{border-top:1px solid #444740;padding-top:24px}
+h3{font-size:30px;margin:14px 0 16px;letter-spacing:-.04em}
+.about{grid-template-columns:36% 1fr}.about img{width:100%;aspect-ratio:1.05;object-fit:cover;object-position:center 21%;border-radius:16px}.social{gap:24px;font-size:14px;margin-top:20px;flex-wrap:wrap}
+.contact{align-items:start}.mail{display:inline-block;margin-top:24px;color:var(--green);border-bottom:1px solid;padding-bottom:4px;overflow-wrap:anywhere}
+form{display:grid;gap:18px;grid-template-columns:1fr 1fr}label{display:grid;gap:7px;font-size:14px;color:#ddd;min-width:0}input,select,textarea{background:#131512;color:white;font-size:16px;border:1px solid #363934;border-radius:9px;width:100%;padding:13px 14px;min-width:0}
+.full{grid-column:1/-1}textarea{resize:vertical}form button{justify-self:start}#notice{margin:0;font-size:15px}#notice:empty{display:none}
+footer .wrap{gap:16px;flex-wrap:wrap;padding-block:35px;color:var(--soft);font-size:14px}
+dialog{background:#111210;color:white;border:1px solid #393b37;border-radius:18px;padding:0;max-width:min(94vw,870px);max-height:94dvh}
+dialog::backdrop{background:#000e}body:has(dialog[open]){overflow:hidden}
+.modal{display:grid;grid-template-columns:min(47dvh,44vw) minmax(220px,340px);align-items:center}
+video{aspect-ratio:9/16;background:black;max-height:86dvh;object-fit:contain}
+.info{padding:32px}.info p{font-size:16px}.info .link{display:block;margin-top:15px}
+#close{position:absolute;right:12px;top:12px;border-radius:50%;font:26px Arial;background:#151614dd;width:44px;height:44px;border:1px solid #888}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[hidden]{display:none!important}
+@media(max-width:960px){
+ .hero .wrap{min-height:0;padding-block:60px}.hero h1{font-size:5.84vw}.hero .label{font-size:11px}
+ .hero p{font-size:16px}.actions{gap:15px}.cta{padding-inline:18px}
+ nav{gap:20px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .contact,.about{gap:5%}.about img{aspect-ratio:3/4}.process{gap:20px}
+}
+@media(max-width:760px){
+ header .wrap{height:66px}.brand{font-size:16px}.brand img{width:52px}#menu{display:block;padding:12px;min-height:44px}
+ nav{display:none;position:absolute;top:100%;right:0;left:0;background:#0b0c0b;border-bottom:1px solid var(--line);padding:12px 5% 24px}
+ nav.open{display:grid;gap:5px}nav a{font-size:17px}nav .outline{text-align:center}
+ .hero .wrap,.about,.contact{grid-template-columns:1fr;gap:36px}
+ .hero .wrap{padding-block:34px 40px;gap:26px}.hero h1{font-size:clamp(34px,11.3vw,75px);margin-block:18px}.hero p{width:100%;max-width:445px}
+ .actions{margin-top:22px;gap:20px}.showcase{width:min(96%,435px);margin:auto}.deck{width:min(64vw,300px)}
+ .strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 6px;text-align:center}.strip span{grid-column:1/-1}.strip img{margin:auto;width:80%;max-width:105px;height:34px}.strip .logo-herliefs,.strip .logo-vk{height:38px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+ .tools{gap:6px}.tools button{font-size:13px;padding:11px 12px;min-height:44px}.meta{font-size:13px}.watch strong{font-size:18px}
+ .process{grid-template-columns:1fr;gap:26px;margin-top:30px}.about img{max-width:460px;aspect-ratio:1.2}
+ .about p,.contact p{font-size:16px}
+ .modal{display:block;width:min(92vw,440px)}video{height:min(63dvh,138vw);width:100%}.info{padding:20px}.info h3{margin-block:6px;font-size:24px}.info p{font-size:14px}.info .link{margin:4px 0 0}
+ #close{top:5px;right:5px}dialog{padding-top:52px}
+ .time{left:8px;bottom:12px}.smallplay{right:8px;bottom:8px;width:34px;height:34px}
+}
+@media(max-width:510px){
+ .tools{width:100%}.tools button{flex:auto;min-width:24%}.tools button:nth-last-child(-n+2){flex-basis:44%}
+}
+@media(max-width:440px){form{grid-template-columns:1fr}.hero .label{font-size:10px;letter-spacing:.06em;gap:8px}.actions{gap:14px}.actions .link,.cta{font-size:14px}.hero .label:before{width:16px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.watch img{transition:none;transform:none!important}}
+dialog.cinema{padding:0;border:0;background:transparent;max-width:98vw;max-height:98dvh;border-radius:0}
+.cinema .modal{display:block}
+.cinema video{width:min(90vw,48dvh);height:auto;max-height:86dvh}
+.cinema .info{display:none}
+.cinema #close{position:fixed;right:12px;top:12px;background:#111b;color:#fff;border:0}
+</style>
 </head>
-<body class="flex flex-col min-h-screen">
-
-    <!-- Navigation Component -->
-    <header class="fixed top-0 w-full z-50 bg-black/90 backdrop-blur-md border-b border-white/5">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 md:h-24 flex items-center justify-between">
-
-            <!-- Logo + Name -->
-            <a
-                href="#home"
-                onclick="router('home')"
-                class="flex items-center gap-3 sm:gap-4 md:gap-6 text-white hover:text-accent transition-colors">
-                <img
-                    src="AMLogo.png"
-                    alt="Aron Mondragon personal logo"
-                    class="h-8 sm:h-10 md:h-14 w-auto" 
-                />
-                <span class="text-sm sm:text-base md:text-xl font-bold tracking-tight">
-                    Aron Mondragon
-                </span>
-            </a>
-
-            <!-- Desktop Nav -->
-            <nav class="hidden md:flex gap-8 text-sm font-medium text-zinc-400" aria-label="Primary">
-                <button onclick="router('short-form')" class="hover:text-white transition-colors nav-item" data-route="short-form">
-                    Short-form
-                </button>
-                <button onclick="router('long-form')" class="hover:text-white transition-colors nav-item" data-route="long-form">
-                    Long-form
-                </button>
-                <!--
-                <button onclick="router('graphics')" class="hover:text-white transition-colors nav-item" data-route="graphics">
-                    Graphics
-                </button>
-                -->
-                <button onclick="router('about')" class="hover:text-white transition-colors nav-item" data-route="about">
-                    About
-                </button>
-                <button onclick="router('contact')" class="hover:text-white transition-colors nav-item" data-route="contact">
-                    Contact
-                </button>
-            </nav>
-
-            <!-- Mobile Menu Toggle -->
-            <button onclick="toggleMobile()" class="md:hidden text-white p-2 touch-target flex items-center justify-center" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="stroke-current" role="img" aria-hidden="true">
-                    <title>Open navigation menu</title>
-                    <path d="M4 8h16M4 16h16" stroke-width="2" stroke-linecap="square"/>
-                </svg>
-            </button>
-        </div>
-    </header>
-
-    <!-- Mobile Nav Overlay -->
-    <div id="mobile-menu" class="hidden fixed top-16 sm:top-20 left-0 w-full bg-surface border-b border-white/5 md:hidden z-40">
-        <div class="flex flex-col p-4 gap-2 text-center" role="menu" aria-label="Mobile navigation">
-            <button onclick="router('short-form'); toggleMobile()" class="py-4 text-zinc-300 hover:text-white touch-target text-base" role="menuitem">Short-form</button>
-            <button onclick="router('long-form'); toggleMobile()" class="py-4 text-zinc-300 hover:text-white touch-target text-base" role="menuitem">Long-form</button>
-            <!--<button onclick="router('graphics'); toggleMobile()" class="py-4 text-zinc-300 hover:text-white touch-target text-base">Graphics</button>-->
-            <button onclick="router('about'); toggleMobile()" class="py-4 text-zinc-300 hover:text-white touch-target text-base" role="menuitem">About</button>
-            <button onclick="router('contact'); toggleMobile()" class="py-4 text-zinc-300 hover:text-white touch-target text-base" role="menuitem">Contact</button>
-        </div>
-    </div>
-
-    <!-- Main Content Area -->
-    <main class="flex-grow pt-16 sm:pt-20">
-        
-        <!-- HOME PAGE -->
-        <div id="home" class="page-view active relative overflow-hidden">
-
-            <!-- Background effects -->
-            <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
-                <!-- Soft green glow top-left - reduced on mobile -->
-                <div class="absolute -top-40 -left-40 w-[300px] sm:w-[400px] md:w-[600px] h-[300px] sm:h-[400px] md:h-[600px] rounded-full
-                            bg-accent/10 blur-[100px] sm:blur-[120px] md:blur-[160px]"></div>
-
-                <!-- Secondary subtle glow bottom-right - reduced on mobile -->
-                <div class="absolute bottom-[-200px] sm:bottom-[-300px] right-[-200px] sm:right-[-300px] w-[400px] sm:w-[500px] md:w-[700px] h-[400px] sm:h-[500px] md:h-[700px]
-                            rounded-full bg-accent/5 blur-[80px] sm:blur-[100px]"></div>
-
-                <!-- Very subtle vignette -->
-                <div class="absolute inset-0 bg-gradient-to-b
-                            from-black/40 via-transparent to-black/80"></div>
-            </div>
-
-            <!-- Content -->
-            <section class="relative max-w-6xl mx-auto px-4 sm:px-6 pt-20 pb-16 sm:pt-24 sm:pb-20 md:pt-36 md:pb-32" aria-labelledby="home-heading">
-                <div class="max-w-3xl">
-
-                    <!-- Eyebrow -->
-                    <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 mb-6 sm:mb-8">
-                        <span class="px-3 py-1 rounded-full text-[10px] sm:text-xs font-mono uppercase tracking-wide
-                                    bg-white/5 border border-white/10 text-accent inline-block w-fit">
-                            Video Editor • Performance Marketing Specialist
-                        </span>
-                        <span class="text-[10px] sm:text-xs text-zinc-500 font-mono">
-                            Trusted by 20+ clients
-                        </span>
-                    </div>
-
-                    <!-- Main heading (single h1) -->
-                    <h1
-                    id="home-heading"
-                    class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl xl:text-8xl
-                            font-semibold tracking-tight
-                            leading-[1.1] sm:leading-[0.95]
-                            mb-3 sm:mb-4">
-                    Aron Mondragon
-                    </h1>
-
-                    <!-- Supporting hero line -->
-                    <p
-                    class="text-sm sm:text-base md:text-lg lg:text-xl xl:text-4xl
-                            font-semibold tracking-tight
-                            leading-tight
-                            mb-5 sm:mb-7">
-                    Videos edited for <span class="text-accent">growth.</span>
-                    </p>
-
-                    <!-- Subcopy -->
-                    <p
-                    class="text-base sm:text-lg md:text-xl
-                            text-zinc-400
-                            leading-relaxed
-                            max-w-2xl
-                            mb-9 sm:mb-13">
-                    Specializing in high-retention ads, YouTube storytelling, and short-form content
-                    that turns raw footage into measurable growth for brands and creators.
-                    </p>
-
-                    <!-- CTAs -->
-                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-6">
-                        <button
-                            onclick="router('contact')"
-                            class="rounded-full px-6 sm:px-8 py-4 text-sm font-medium
-                                    bg-accent text-black
-                                    hover:bg-white transition-colors text-center touch-target">
-                            Let's talk about your project
-                        </button>
-                        <!--
-                        <button
-                        onclick="router('long-form')"
-                        class="text-sm text-zinc-400 hover:text-white transition-colors">
-                        View work →
-                        </button>
-                        -->
-                    </div>
-
-                </div>
-            </section>
-        </div>
-
-        <!-- LONG-FORM PAGE -->
-        <div id="long-form" class="page-view" aria-labelledby="long-form-heading">
-            <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 md:py-16">
-                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4 mb-8 sm:mb-12 md:mb-16">
-                    <div>
-                        <h2 id="long-form-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold mb-2 sm:mb-4">Long-form</h2>
-                        <p class="text-sm sm:text-base text-zinc-400">YouTube explainers, commercials, and podcasts.</p>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 md:gap-x-8 gap-y-10 sm:gap-y-12 md:gap-y-16">
-                    <!-- Project 1 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-video relative mb-3 sm:mb-5 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors">
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/6dMtY3aB_78"
-                                title="Don't Buy an Airbnb if it Has THIS (4 Warning Signs) - edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                loading="lazy"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>
-                        </div>
-                        <div class="flex justify-between items-start gap-4">
-                            <div class="space-y-1 min-w-0">
-                                <h3 class="text-base sm:text-lg md:text-xl font-semibold group-hover:text-accent transition-colors leading-tight">
-                                    Don't Buy an Airbnb if it Has THIS (4 Warning Signs)
-                                </h3>
-                                <p class="text-xs sm:text-sm text-zinc-500">Client: Real Estate Robinsons</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 2 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-video relative mb-3 sm:mb-5 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors">
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/LgVPazw6Kfg"
-                                title="Mixed Media Art Supplies I NEVER Leave Home Without! - edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                loading="lazy"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>
-                        </div>
-                        <div class="flex justify-between items-start">
-                            <div class="space-y-1">
-                                <h3 class="text-base sm:text-lg md:text-xl font-semibold group-hover:text-accent transition-colors leading-tight">
-                                    Mixed Media Art Supplies I NEVER Leave Home Without!
-                                </h3>
-                                <p class="text-xs sm:text-sm text-zinc-500">Client: Karen Campbell</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 3 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-video relative mb-3 sm:mb-5 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors">
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://drive.google.com/file/d/1oeX1EwvRWlbfz_fXWQgV6-fraopa8RNL/preview"
-                                title="ESP Podcast Episode 16 - edited by Aron Mondragon"
-                                frameborder="0"
-                                loading="lazy"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>
-                        </div>
-
-                        <div class="flex justify-between items-start">
-                            <div class="space-y-1">
-                                <h3 class="text-base sm:text-lg md:text-xl font-semibold group-hover:text-accent transition-colors leading-tight">
-                                    ESP Podcast Episode 16
-                                </h3>
-                                <p class="text-xs sm:text-sm text-zinc-500">Client: Mike Michalowicz</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Project 4 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-video relative mb-3 sm:mb-5 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors">
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://drive.google.com/file/d/1p2sCTXr6ATeSS2kF6EUQdVmHN7uEbJM6/preview"
-                                title="Mammoth Founders Video - edited by Aron Mondragon"
-                                frameborder="0"
-                                loading="lazy"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>
-                        </div>
-
-                        <div class="flex justify-between items-start">
-                            <div class="space-y-1">
-                                <h3 class="text-base sm:text-lg md:text-xl font-semibold group-hover:text-accent transition-colors leading-tight">
-                                    Mammoth Founders Video
-                                </h3>
-                                <p class="text-xs sm:text-sm text-zinc-500">Client: Mammoth</p>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </section>
-        </div>
-
-        <!-- SHORT-FORM PAGE -->
-        <div id="short-form" class="page-view" aria-labelledby="short-form-heading">
-            <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 md:py-16">
-                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4 mb-8 sm:mb-12 md:mb-16">
-                    <div>
-                        <h2 id="short-form-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold mb-2 sm:mb-4">Short-form</h2>
-                        <p class="text-sm sm:text-base text-zinc-400">High-paced Reels, TikToks, and Shorts focused on virality.</p>
-                    </div>
-                </div>
-
-                <!-- 3 Column Grid for Vertical Content -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-4 sm:gap-x-6 gap-y-8 sm:gap-y-12">
-                    <!-- Short 1 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-[9/16] relative mb-3 sm:mb-4 overflow-hidden
-                                    border border-white/5
-                                    group-hover:border-accent/40
-                                    transition-colors">
-
-                            <!-- YouTube Shorts Embed -->
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/Rz8BXpLy7dk?rel=0&modestbranding=1"
-                                title="Carlos Yulo Awarded Massive Gifts from the Philippine Government - short edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen
-                                loading="lazy">
-                            </iframe>
-                        </div>
-
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors leading-tight">
-                                Carlos Yulo Video
-                            </h3>
-                            <div class="flex justify-between items-center">
-                                <p class="text-xs text-zinc-500">Short-form sports edit</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Short 2 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-[9/16] relative mb-3 sm:mb-4 overflow-hidden
-                                    border border-white/5
-                                    group-hover:border-accent/40
-                                    transition-colors">
-
-                            <!-- YouTube Shorts Embed -->
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/1GIZK_MNtWc?rel=0&modestbranding=1"
-                                title="Neu Breed Creatives Ad - short edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen
-                                loading="lazy">
-                            </iframe>
-
-                        </div>
-
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors leading-tight">
-                                Neu Breed Creatives Ad
-                            </h3>
-                            <div class="flex justify-between items-center">
-                                <p class="text-xs text-zinc-500">Short-form brand ad</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Short 3 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-[9/16] relative mb-3 sm:mb-4 overflow-hidden
-                                    border border-white/5
-                                    group-hover:border-accent/40
-                                    transition-colors">
-
-                            <!-- YouTube Shorts Embed -->
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/XrFuOILuz30?rel=0&modestbranding=1"
-                                title="XNote Ad - short edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen
-                                loading="lazy">
-                            </iframe>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors leading-tight">
-                                XNote Ad
-                            </h3>
-                            <div class="flex justify-between items-center">
-                                <p class="text-xs text-zinc-500">Short-form product ad</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Short 4 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-[9/16] relative mb-3 sm:mb-4 overflow-hidden
-                                    border border-white/5
-                                    group-hover:border-accent/40
-                                    transition-colors">
-
-                            <!-- YouTube Shorts Embed -->
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/zkgW3ZWiytY?rel=0&modestbranding=1"
-                                title="DIMO Macaron Ad - short edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen
-                                loading="lazy">
-                            </iframe>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors leading-tight">
-                                DIMO Macaron Ad
-                            </h3>
-                            <div class="flex justify-between items-center">
-                                <p class="text-xs text-zinc-500">Short-form product ad</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Short 5 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-[9/16] relative mb-3 sm:mb-4 overflow-hidden
-                                    border border-white/5
-                                    group-hover:border-accent/40
-                                    transition-colors">
-
-                            <!-- YouTube Shorts Embed -->
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/eSZWUMc2-9k?rel=0&modestbranding=1"
-                                title="Luma Nutrition Nattokinase Ad - short edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen
-                                loading="lazy">
-                            </iframe>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors leading-tight">
-                                Luma Nutrition Nattokinase Ad
-                            </h3>
-                            <div class="flex justify-between items-center">
-                                <p class="text-xs text-zinc-500">Short-form supplement ad</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Short 6 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-[9/16] relative mb-3 sm:mb-4 overflow-hidden
-                                    border border-white/5
-                                    group-hover:border-accent/40
-                                    transition-colors">
-
-                            <!-- YouTube Shorts Embed -->
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/ejdBYufDuOw?rel=0&modestbranding=1"
-                                title="AppLovin Ad - short edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen
-                                loading="lazy">
-                            </iframe>
-
-                        </div>
-
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors leading-tight">
-                                AppLovin Ad
-                            </h3>
-                            <div class="flex justify-between items-center">
-                                <p class="text-xs text-zinc-500">Short-form app ad</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Short 7 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-[9/16] relative mb-3 sm:mb-4 overflow-hidden
-                                    border border-white/5
-                                    group-hover:border-accent/40
-                                    transition-colors">
-
-                            <!-- YouTube Shorts Embed -->
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/m5GP5Ei7OK8?rel=0&modestbranding=1"
-                                title="VKTRY Insoles Ad - short edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen
-                                loading="lazy">
-                            </iframe>
-
-                        </div>
-
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors leading-tight">
-                                VKTRY Insoles Ad
-                            </h3>
-                            <div class="flex justify-between items-center">
-                                <p class="text-xs text-zinc-500">Short-form performance ad</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Short 8 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-[9/16] relative mb-3 sm:mb-4 overflow-hidden
-                                    border border-white/5
-                                    group-hover:border-accent/40
-                                    transition-colors">
-
-                            <!-- YouTube Shorts Embed -->
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/qi9I-ptUysc?rel=0&modestbranding=1"
-                                title="Kerala Botanics Ad - short edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen
-                                loading="lazy">
-                            </iframe>
-
-                        </div>
-
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors leading-tight">
-                                Kerala Botanics Ad
-                            </h3>
-                            <div class="flex justify-between items-center">
-                                <p class="text-xs text-zinc-500">Short-form skincare ad</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Short 9 -->
-                    <article class="group">
-                        <div class="bg-subtle w-full aspect-[9/16] relative mb-3 sm:mb-4 overflow-hidden
-                                    border border-white/5
-                                    group-hover:border-accent/40
-                                    transition-colors">
-
-                            <!-- YouTube Shorts Embed -->
-                            <iframe
-                                class="absolute inset-0 w-full h-full"
-                                src="https://www.youtube.com/embed/LHUTaXYlzFc?rel=0&modestbranding=1"
-                                title="RescueMD Ad - short edited by Aron Mondragon"
-                                frameborder="0"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen
-                                loading="lazy">
-                            </iframe>
-
-                        </div>
-
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors leading-tight">
-                                RescueMD Ad
-                            </h3>
-                            <div class="flex justify-between items-center">
-                                <p class="text-xs text-zinc-500">Short-form skincare ad</p>
-                            </div>
-                        </div>
-                    </article>
-                    
-                </div>
-            </section>
-        </div>
-
-        <!-- GRAPHICS PAGE -->
-        <div id="graphics" class="page-view" aria-labelledby="graphics-heading">
-            <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 md:py-16">
-                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4 mb-8 sm:mb-12 md:mb-16">
-                    <div>
-                        <h2 id="graphics-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold mb-2 sm:mb-4">Graphics</h2>
-                        <p class="text-sm sm:text-base text-zinc-400">Thumbnails, motion assets, and brand identity systems.</p>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-                    <!-- Graphic 1 -->
-                    <article class="group cursor-pointer">
-                        <div class="bg-subtle w-full aspect-video relative mb-3 sm:mb-4 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors" aria-hidden="true">
-                             <div class="absolute inset-0 flex items-center justify-center">
-                                <span class="text-4xl sm:text-5xl opacity-20 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0">🖼️</span>
-                            </div>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors">High CTR Thumbnails</h3>
-                            <p class="text-xs text-zinc-500">YouTube / A/B Testing</p>
-                        </div>
-                    </article>
-
-                    <!-- Graphic 2 -->
-                    <article class="group cursor-pointer">
-                        <div class="bg-subtle w-full aspect-square relative mb-3 sm:mb-4 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors" aria-hidden="true">
-                             <div class="absolute inset-0 flex items-center justify-center">
-                                <span class="text-4xl sm:text-5xl opacity-20 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0">🅰️</span>
-                            </div>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors">Typography Suite</h3>
-                            <p class="text-xs text-zinc-500">Motion Guidelines</p>
-                        </div>
-                    </article>
-
-                    <!-- Graphic 3 -->
-                    <article class="group cursor-pointer">
-                        <div class="bg-subtle w-full aspect-video relative mb-3 sm:mb-4 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors" aria-hidden="true">
-                             <div class="absolute inset-0 flex items-center justify-center">
-                                <span class="text-4xl sm:text-5xl opacity-20 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0">📉</span>
-                            </div>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors">Lower Thirds Pack</h3>
-                            <p class="text-xs text-zinc-500">Broadcast / Stream</p>
-                        </div>
-                    </article>
-
-                    <!-- Graphic 4 -->
-                    <article class="group cursor-pointer">
-                        <div class="bg-subtle w-full aspect-square relative mb-3 sm:mb-4 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors" aria-hidden="true">
-                             <div class="absolute inset-0 flex items-center justify-center">
-                                <span class="text-4xl sm:text-5xl opacity-20 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0">📦</span>
-                            </div>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors">3D Product Mockups</h3>
-                            <p class="text-xs text-zinc-500">Cinema 4D / Blender</p>
-                        </div>
-                    </article>
-
-                    <!-- Graphic 5 -->
-                    <article class="group cursor-pointer">
-                        <div class="bg-subtle w-full aspect-video relative mb-3 sm:mb-4 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors" aria-hidden="true">
-                             <div class="absolute inset-0 flex items-center justify-center">
-                                <span class="text-4xl sm:text-5xl opacity-20 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0">⚡</span>
-                            </div>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors">Transition Assets</h3>
-                            <p class="text-xs text-zinc-500">Alpha Channel</p>
-                        </div>
-                    </article>
-
-                     <!-- Graphic 6 -->
-                     <article class="group cursor-pointer">
-                        <div class="bg-subtle w-full aspect-square relative mb-3 sm:mb-4 overflow-hidden border border-white/5 group-hover:border-accent/40 transition-colors" aria-hidden="true">
-                             <div class="absolute inset-0 flex items-center justify-center">
-                                <span class="text-4xl sm:text-5xl opacity-20 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0">📺</span>
-                            </div>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-base sm:text-lg font-semibold group-hover:text-accent transition-colors">Channel Identity</h3>
-                            <p class="text-xs text-zinc-500">Full Rebrand</p>
-                        </div>
-                    </article>
-                </div>
-            </section>
-        </div>
-
-        <!-- ABOUT PAGE -->
-        <div id="about" class="page-view" aria-labelledby="about-heading">
-            <section class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-20">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-12 md:gap-16 items-start">
-
-                    <!-- Text Content -->
-                    <div class="space-y-8 sm:space-y-10 order-2 md:order-1">
-                        <div>
-                            <span class="text-accent font-mono text-[10px] sm:text-xs uppercase tracking-widest mb-2 sm:mb-3 block">
-                                The Process
-                            </span>
-                            <h2 id="about-heading" class="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight">
-                                More than just cuts.
-                            </h2>
-                        </div>
-
-                        <div class="text-sm sm:text-base text-zinc-400 leading-relaxed space-y-4 sm:space-y-6 max-w-xl">
-                            <p>
-                                In 2026, attention is the most valuable currency.
-                                As a performance-driven video editor, I don't just assemble clips.
-                                I engineer pacing, sound design, and visual rhythm to keep viewers watching longer and taking action.
-                            </p>
-                            <p>
-                                With 4+ years working in Adobe Premiere Pro, After Effects, Photoshop, and emerging AI tools,
-                                my process blends cinematic polish with direct-response performance. Every creative decision is intentional.
-                                If it doesn't support retention, clarity, or conversion, it doesn't stay.
-                            </p>
-                            <p>
-                                Whether I'm helping scale a YouTube channel or lowering CPA on paid ads,
-                                every edit is built around one thing: a clearly defined KPI and measurable ROI.
-                            </p>
-                        </div>
-
-                        <!-- Tech Stack -->
-                        <div class="pt-6 sm:pt-8 border-t border-white/10">
-                            <h3 class="text-white font-medium mb-3 sm:mb-4 text-xs sm:text-sm uppercase tracking-wide">
-                                Tech Stack
-                            </h3>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-2 sm:px-3 py-1 bg-white/5 border border-white/10 text-[10px] sm:text-xs text-zinc-300">
-                                    Premiere Pro
-                                </span>
-                                <span class="px-2 sm:px-3 py-1 bg-white/5 border border-white/10 text-[10px] sm:text-xs text-zinc-300">
-                                    Photoshop
-                                </span>
-                                <span class="px-2 sm:px-3 py-1 bg-white/5 border border-white/10 text-[10px] sm:text-xs text-zinc-300">
-                                    AI Tools
-                                </span>
-                                <span class="px-2 sm:px-3 py-1 bg-white/5 border border-white/10 text-[10px] sm:text-xs text-zinc-300">
-                                    After Effects
-                                </span>
-                                <span class="px-2 sm:px-3 py-1 bg-white/5 border border-white/10 text-[10px] sm:text-xs text-zinc-300">
-                                    Capcut
-                                </span>
-                                <span class="px-2 sm:px-3 py-1 bg-white/5 border border-white/10 text-[10px] sm:text-xs text-zinc-300">
-                                    Frame.io
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Image Column -->
-                    <div class="relative order-1 md:order-2">
-
-                        <!-- Soft background glow -->
-                        <div class="absolute -top-10 sm:-top-20 -right-10 sm:-right-20 w-[150px] sm:w-[200px] md:w-[300px] h-[150px] sm:h-[200px] md:h-[300px]
-                                    bg-accent/10 blur-[60px] sm:blur-[80px] md:blur-[120px] rounded-full pointer-events-none" aria-hidden="true">
-                        </div>
-
-                        <!-- Image wrapper -->
-                        <div class="relative aspect-[4/5] w-full max-w-sm mx-auto md:max-w-none overflow-hidden
-                                    border border-white/10 bg-black">
-
-                            <!-- Your actual image -->
-                            <img
-                                src="AronPic2.png"
-                                alt="Portrait of video editor Aron Mondragon"
-                                class="w-full h-full object-cover"
-                            />
-
-                            <!-- Subtle gradient overlay -->
-                            <div class="absolute inset-0 bg-gradient-to-t
-                                        from-black/60 via-black/10 to-transparent">
-                            </div>
-
-                            <!-- Status card -->
-                            <div class="absolute bottom-3 sm:bottom-5 left-3 sm:left-5 right-3 sm:right-5
-                                        bg-black/80 backdrop-blur
-                                        border border-white/10 p-3 sm:p-4">
-                                <div class="flex items-center justify-between text-[10px] sm:text-xs font-mono text-zinc-400 mb-2">
-                                    <span>STATUS</span>
-                                    <span class="flex items-center gap-2 text-accent">
-                                        <span class="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-accent"></span>
-                                        AVAILABLE
-                                    </span>
-                                </div>
-                                <div class="h-1 bg-zinc-800 w-full overflow-hidden" aria-hidden="true">
-                                    <div class="h-full bg-accent w-2/3"></div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-        </div>
-
-
-        <!-- CONTACT PAGE -->
-        <div id="contact" class="page-view" aria-labelledby="contact-heading">
-            <section class="max-w-2xl mx-auto px-4 sm:px-6 py-10 sm:py-12 md:py-16">
-                
-                <!-- Header -->
-                <div class="text-center mb-8 sm:mb-12">
-                    <h2 id="contact-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 sm:mb-4">Let's edit your next hit.</h2>
-                    <p class="text-sm sm:text-base text-zinc-400">
-                        Accepting clients for 2026. Fill out the form or email directly.
-                    </p>
-                </div>
-
-                <!-- Form Card -->
-                <div class="bg-surface border border-white/5 p-5 sm:p-8 md:p-10">
-                    <form
-                        action="https://formspree.io/f/xzdvzvek"
-                        method="POST"
-                        class="space-y-5 sm:space-y-6"
-                        aria-label="Contact form"
-                    >
-
-                        <!-- Hidden metadata -->
-                        <input type="hidden" name="_subject" value="New Portfolio Inquiry" />
-                        <input type="hidden" name="_template" value="table" />
-
-                        <!-- Name + Email -->
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
-                            <div class="space-y-2">
-                                <label class="text-[10px] sm:text-xs font-medium text-zinc-500 uppercase" for="contact-name">
-                                    Your Name
-                                </label>
-                                <input
-                                    id="contact-name"
-                                    type="text"
-                                    name="name"
-                                    required
-                                    class="w-full bg-black/50 border border-white/10 p-3 sm:p-3 text-white focus-ring transition-all text-base"
-                                    placeholder="John Doe"
-                                />
-                            </div>
-
-                            <div class="space-y-2">
-                                <label class="text-[10px] sm:text-xs font-medium text-zinc-500 uppercase" for="contact-email">
-                                    Email
-                                </label>
-                                <input
-                                    id="contact-email"
-                                    type="email"
-                                    name="email"
-                                    required
-                                    class="w-full bg-black/50 border border-white/10 p-3 sm:p-3 text-white focus-ring transition-all text-base"
-                                    placeholder="john@company.com"
-                                />
-                            </div>
-                        </div>
-
-                        <!-- Project Type -->
-                        <div class="space-y-2">
-                            <label class="text-[10px] sm:text-xs font-medium text-zinc-500 uppercase" for="project-type">
-                                Project Type
-                            </label>
-                            <select
-                                id="project-type"
-                                name="project_type"
-                                required
-                                class="w-full bg-black/50 border border-white/10 p-3 sm:p-3 text-white focus-ring transition-all appearance-none cursor-pointer text-base"
-                            >
-                                <option value="">Select a project type</option>
-                                <option>Social Media Ads (UGC)</option>
-                                <option>YouTube Long Form</option>
-                                <option>Shorts / TikToks</option>
-                            </select>
-                        </div>
-
-                        <!-- Message -->
-                        <div class="space-y-2">
-                            <label class="text-[10px] sm:text-xs font-medium text-zinc-500 uppercase" for="project-details">
-                                Project Details
-                            </label>
-                            <textarea
-                                id="project-details"
-                                name="message"
-                                rows="4"
-                                required
-                                class="w-full bg-black/50 border border-white/10 p-3 sm:p-3 text-white focus-ring transition-all text-base"
-                                placeholder="Tell me about your footage amount, desired style, and deadline..."
-                            ></textarea>
-                        </div>
-
-                        <!-- Submit -->
-                        <button
-                            type="submit"
-                            class="w-full bg-accent text-black font-bold py-4 text-sm uppercase tracking-wider hover:bg-white transition-colors touch-target"
-                        >
-                            Send Inquiry
-                        </button>
-
-                        <!-- Microcopy -->
-                        <p class="text-[10px] sm:text-xs text-zinc-500 text-center">
-                            I usually reply within 24 hours.
-                        </p>
-
-                    </form>
-                </div>
-
-                <!-- Direct Email -->
-                <div class="mt-8 sm:mt-12 text-center border-t border-white/5 pt-6 sm:pt-8">
-                    <a
-                        href="mailto:mondragonaron11@gmail.com"
-                        class="text-base sm:text-lg md:text-xl font-medium text-white hover:text-accent transition-colors break-all"
-                    >
-                        mondragonaron11@gmail.com
-                    </a>
-                </div>
-
-            </section>
-        </div>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="border-t border-white/5 bg-black py-4 sm:py-5 mt-auto">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row justify-between items-center gap-3 sm:gap-4">
-
-            <!-- Copyright -->
-            <p class="text-[10px] sm:text-xs text-zinc-500 text-center md:text-left">
-                © 2026 Aron Mondragon. All rights reserved.
-            </p>
-
-            <!-- Social Icons -->
-            <div class="flex items-center gap-2 sm:gap-3 overflow-visible">
-
-                <!-- X -->
-                <a
-                    href="https://x.com/mondieedits"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="X (Twitter) profile for Aron Mondragon"
-                    class="w-10 h-10 sm:w-8 sm:h-8 flex items-center justify-center
-                        text-zinc-500
-                        hover:text-white
-                        transition-colors
-                        overflow-visible touch-target"
-                >
-                    <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current flex-shrink-0" role="img" aria-hidden="true">
-                        <title>X (Twitter) icon</title>
-                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-                    </svg>
-                </a>
-
-                <!-- LinkedIn -->
-                <a
-                    href="https://www.linkedin.com/in/jamondragon/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="LinkedIn profile for Aron Mondragon"
-                    class="w-10 h-10 sm:w-8 sm:h-8 flex items-center justify-center
-                        text-zinc-500
-                        hover:text-white
-                        transition-colors
-                        overflow-visible touch-target"
-                >
-                    <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current flex-shrink-0" role="img" aria-hidden="true">
-                        <title>LinkedIn icon</title>
-                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                    </svg>
-                </a>
-
-                <!-- Instagram -->
-                <a
-                    href="https://www.instagram.com/mondiearon/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Instagram profile for Aron Mondragon"
-                    class="w-10 h-10 sm:w-8 sm:h-8 flex items-center justify-center
-                        text-zinc-500
-                        hover:text-white
-                        transition-colors
-                        overflow-visible touch-target"
-                >
-                    <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current flex-shrink-0" role="img" aria-hidden="true">
-                        <title>Instagram icon</title>
-                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
-                    </svg>
-                </a>
-
-            </div>
-
-        </div>
-        <span class="sr-only">
-            Aron Mondragon is a video editor specializing in performance marketing, YouTube editing, and short-form advertising.
-        </span>
-    </footer>
-
-    <!-- Client-side Logic (mimicking React state) -->
-    <script>
-        function router(route) {
-            // Update UI for views
-            document.querySelectorAll('.page-view').forEach(el => {
-                el.classList.remove('active');
-            });
-            const target = document.getElementById(route);
-            if(target) target.classList.add('active');
-
-            // Scroll top
-            window.scrollTo(0,0);
-
-            // Update Nav State
-            document.querySelectorAll('.nav-item').forEach(btn => {
-                if (btn.dataset.route === route) {
-                    btn.classList.add('text-white');
-                    btn.classList.remove('text-zinc-400');
-                } else {
-                    btn.classList.remove('text-white');
-                    btn.classList.add('text-zinc-400');
-                }
-            });
-        }
-
-        function toggleMobile() {
-            const menu = document.getElementById('mobile-menu');
-            const isHidden = menu.classList.toggle('hidden');
-            const toggleBtn = document.querySelector('button[aria-controls="mobile-menu"]');
-            if (toggleBtn) {
-                toggleBtn.setAttribute('aria-expanded', String(!isHidden));
-            }
-        }
-
-        // Close mobile menu when clicking outside
-        document.addEventListener('click', function(e) {
-            const menu = document.getElementById('mobile-menu');
-            const toggle = e.target.closest('button[onclick="toggleMobile()"]');
-            if (!menu.contains(e.target) && !toggle && !menu.classList.contains('hidden')) {
-                menu.classList.add('hidden');
-                const toggleBtn = document.querySelector('button[aria-controls="mobile-menu"]');
-                if (toggleBtn) {
-                    toggleBtn.setAttribute('aria-expanded', 'false');
-                }
-            }
-        });
-
-        // Init
-        document.addEventListener('DOMContentLoaded', () => {
-            const hashRoute = window.location.hash.replace('#', '');
-            const initialRoute = document.getElementById(hashRoute) ? hashRoute : 'home';
-            router(initialRoute);
-        });
-    </script>
-</body>
-</html>
+<body id="home">
+<header><div class="wrap">
+<a class="brand" href="#home"><img src="media/am.png" alt="" width="444" height="168">Aron Mondragon</a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menu ☰</button>
+<nav id="nav" aria-label="Main"><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact" class="outline">Let’s talk <span>↗</span></a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div><div class="label">AI Performance Creative Producer</div>
+<h1>I turn products<br>into ads <em>that sell.</em></h1>
+<p>I produce AI video ads for <strong>7-9 Figure DTC brands</strong>, from scripted stories to creator-led product demos.</p>
+<div class="actions"><button class="cta" data-key="reel"><span class="tri"></span>Watch my reel</button><a class="link" href="#work">Explore work <span>↓</span></a></div>
+</div>
+<div class="showcase">
+<button class="deck" data-key="reel" aria-label="Play the 30-second DTC showreel with sound">
+<img class="main" alt="" width="360" height="640" fetchpriority="high" src="media/reel-cover.webp">
+<video id="preview" aria-hidden="true" muted loop playsinline preload="none" disablepictureinpicture></video>
+</button>
+</div>
+</div></section>
+<div class="strip"><div class="wrap"><span class="overline">Worked with</span>
+<img src="media/bloomin.svg" alt="Bloomin"><img src="media/vk-logo.png" class="logo-vk" alt="VKTRY">
+<img src="media/herliefs-logo.png" class="logo-herliefs" alt="Herliefs"><img src="media/rescue-logo.png" class="logo-rescue" alt="RescueMD">
+<img src="media/dimo-logo.png" class="logo-dimo" alt="DIMO"><img src="media/xnote-logo.png" alt="XNote"></div></div>
+<section id="work" class="wrap block"><div class="row"><div><div class="label">Portfolio</div><h2>Selected ads<em>.</em></h2></div>
+<div class="tools" role="group" aria-label="Filter ads"><button aria-pressed="true">All</button><button aria-pressed="false">AI ads</button><button aria-pressed="false">Product demo</button><button aria-pressed="false">Creator-led</button><button aria-pressed="false">Storytelling</button></div></div>
+<div class="grid"><article data-format="Storytelling" data-ai><button class="watch" data-key="bloomin-prom" data-name="Bloomin · Prom Night" data-info="A prom invitation in a crowded hallway sets up a reunion decades later. I held on her reaction to the sign before revealing how the night unfolded." data-yt="" aria-label="Play Bloomin · Prom Night ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/bloomin-prom.webp" alt=""><span class="time">5:13</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>Bloomin</strong><span class="meta">AI film · Prom Night</span>
+ </button></article><article data-format="Creator-led" data-ai><button class="watch" data-key="herliefs-serum" data-name="Herliefs · Serum Demo" data-info="I open with a split-screen comparison, then cut to the AI creator holding the serum so viewers can see the bottle and the dropper up close." data-yt="" aria-label="Play Herliefs · Serum Demo ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/herliefs-serum.webp" alt=""><span class="time">1:17</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>Herliefs</strong><span class="meta">AI UGC · Serum Demo</span>
+ </button></article><article data-format="Storytelling" data-ai><button class="watch" data-key="bloomin-date" data-name="Bloomin · First Date" data-info="A glance at a dating profile changes the mood at dinner. I let the reaction shots carry the scene before cutting to the yoga class the next morning." data-yt="" aria-label="Play Bloomin · First Date ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/bloomin-date.webp" alt=""><span class="time">4:27</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>Bloomin</strong><span class="meta">AI film · First Date</span>
+ </button></article><article data-format="Creator-led" data-ai><button class="watch" data-key="herliefs-podcast" data-name="Herliefs · Skin Care" data-info="I paired an AI podcast host with on-screen ratings. Each score lands as she names the next option, so the comparison works even with the sound off." data-yt="" aria-label="Play Herliefs · Skin Care ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/herliefs-podcast.webp" alt=""><span class="time">1:54</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>Herliefs</strong><span class="meta">AI podcast · Skin Care</span>
+ </button></article><article data-format="Product demo"><button class="watch" data-key="vk" data-name="VKTRY" data-info="The dunk comes first. Close-ups of the insole and a spring graphic connect that moment to the product." data-yt="m5GP5Ei7OK8" aria-label="Play VKTRY ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/vk.webp" alt=""><span class="time">1:44</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>VKTRY</strong><span class="meta">Performance footwear · Product demo</span>
+ </button></article><article data-format="Product demo"><button class="watch" data-key="res" data-name="RescueMD" data-info="A pump click, a bead of serum and a macro shot show how the product works before the routine takes over." data-yt="LHUTaXYlzFc" aria-label="Play RescueMD ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/res.webp" alt=""><span class="time">0:47</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>RescueMD</strong><span class="meta">Skincare · Product demo</span>
+ </button></article><article data-format="Storytelling"><button class="watch" data-key="xnote" data-name="XNote" data-info="An eye opening gives the story its first visual hook. Notification graphics and rapid cuts build the sense of distraction." data-yt="XrFuOILuz30" aria-label="Play XNote ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/xnote.webp" alt=""><span class="time">1:31</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>XNote</strong><span class="meta">Consumer tech · Storytelling</span>
+ </button></article><article data-format="Creator-led"><button class="watch" data-key="ker" data-name="Kerala Botanics" data-info="Close-ups of the ingredients lead into a creator applying the oil, bringing the story back to a daily routine." data-yt="qi9I-ptUysc" aria-label="Play Kerala Botanics ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/ker.webp" alt=""><span class="time">1:39</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>Kerala Botanics</strong><span class="meta">Skincare · Creator-led</span>
+ </button></article><article data-format="Creator-led"><button class="watch" data-key="dimo" data-name="DIMO Macaron" data-info="A creator introduces his car. Matching the device in his hand across two locations takes us from unboxing to installation." data-yt="zkgW3ZWiytY" aria-label="Play DIMO Macaron ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/dimo.webp" alt=""><span class="time">0:30</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>DIMO Macaron</strong><span class="meta">Connected devices · Creator-led</span>
+ </button></article><article data-format="Storytelling"><button class="watch" data-key="luma" data-name="Luma Nutrition" data-info="A presenter carries the explanation. Cutaways inside a blood vessel give the viewer a visual reference for what he describes." data-yt="eSZWUMc2-9k" aria-label="Play Luma Nutrition ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/luma.webp" alt=""><span class="time">2:18</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>Luma Nutrition</strong><span class="meta">Supplements · Storytelling</span>
+ </button></article><article data-format="Creator-led"><button class="watch" data-key="app" data-name="AppLovin" data-info="A cutout of the presenter stays on screen as the examples change behind him. The viewer can follow his reactions and the demo at once." data-yt="ejdBYufDuOw" aria-label="Play AppLovin ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/app.webp" alt=""><span class="time">1:25</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>AppLovin</strong><span class="meta">Mobile advertising · Creator-led</span>
+ </button></article><article data-format="Storytelling"><button class="watch" data-key="neu" data-name="Neu Breed" data-info="The edit uses monochrome cutouts, green accents and a chess piece to make the shift from a problem to a decision visible." data-yt="1GIZK_MNtWc" aria-label="Play Neu Breed ad">
+ <span class="thumb"><img width="486" height="648" loading="lazy" src="media/neu.webp" alt=""><span class="time">0:57</span><span class="smallplay" aria-hidden="true"></span></span>
+ <strong>Neu Breed</strong><span class="meta">Creative services · Storytelling</span>
+ </button></article></div><div id="count" class="sr" role="status"></div>
+</section>
+<section id="process" class="wrap block"><div class="label">Creative process</div><h2>What we’ll test next<em>.</em></h2>
+<div class="process">
+<div><span class="step">01 / Strategy</span><h3>Find the angle</h3><p>I start with the product, the customer’s objections and your current ads. We pick a question the next creative should answer.</p></div>
+<div><span class="step">02 / Production</span><h3>Build the ad</h3><p>I cut creator footage, direct AI-generated scenes and build product demos. Voice, captions and sound design carry the story through to the offer.</p></div>
+<div><span class="step">03 / Iteration</span><h3>Compare versions</h3><p>We can change the first three seconds while keeping the rest of an ad consistent. I use hook rate, hold rate and acquisition cost to plan the next edit.</p></div>
+</div></section>
+<section id="about" class="wrap block about">
+<img src="media/aron.webp" loading="lazy" alt="Aron Mondragon" width="540" height="720">
+<div><div class="label">About me</div><h2>I’m Aron Mondragon<em>.</em></h2>
+<p>For over four years, I’ve been editing video. Today I focus on direct-to-consumer advertising, from quick product demos to scripted AI stories.</p>
+<p>I work in Premiere Pro and After Effects, with AI tools for scenes, voice and product visuals. I can join your creative team for a single launch or an ongoing testing schedule.</p>
+<div class="social"><a href="https://www.linkedin.com/in/jamondragon/">LinkedIn ↗</a><a href="https://www.instagram.com/mondiearon/">Instagram ↗</a><a href="https://x.com/mondieedits">X ↗</a></div></div>
+</section>
+<section id="contact" class="wrap block contact">
+<div><div class="label">Work with me</div><h2>What are<br>you selling<em>?</em></h2>
+<p>Send me your product link, what you’ve tried and when you want to launch.</p><a href="mailto:mondragonaron11@gmail.com" class="mail">mondragonaron11@gmail.com</a></div>
+<form action="https://formspree.io/f/xzdvzvek" method="post">
+<input type="hidden" name="_subject" value="New DTC creative inquiry">
+<label>Name<input required name="name" autocomplete="name"></label><label>Email<input required name="email" type="email" autocomplete="email"></label>
+<label class="full">Project type<select name="project_type" required><option value="">Choose a service</option><option>AI video ad production</option><option>UGC and direct-response editing</option><option>Monthly creative production</option><option>Creative strategy and testing</option><option>Full-time or contract opportunity</option></select></label>
+<label class="full">Brand or product link (optional)<input name="website" placeholder="yourbrand.com"></label>
+<label>Ads per month (optional)<input name="volume" placeholder="e.g. 12"></label>
+<label>Budget (optional)<input name="budget" placeholder="Range and currency"></label>
+<label class="full">Project details<textarea name="message" rows="4" required placeholder="Your product, audience and timeline"></textarea></label>
+<button class="cta full" type="submit">Send inquiry ↗</button><p id="notice" class="full" role="status"></p>
+</form></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year">2026</span> Aron Mondragon</span><a class="link" href="#home">Back to top <span>↑</span></a></div></footer>
+<dialog aria-labelledby="title"><div class="modal"><video playsinline controls preload="none" aria-label="Ad player"></video>
+<div class="info"><span class="label" id="kind"></span><h3 id="title"></h3><p id="note"></p><a class="link" id="direct" target="_blank" rel="noopener"></a></div>
+<button id="close" aria-label="Close video">×</button></div></dialog>
+<script>
+const one=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)];
+const track=(event,creative)=>{(window.dataLayer=window.dataLayer||[]).push({event,creative})};
+const menu=one('#menu'),nav=one('nav'),modal=one('dialog'),player=one('dialog video');
+const preview=one('#preview'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const network=navigator.connection;
+let inView=false,initialized=false;
+const shouldPlay=()=>initialized&&inView&&!modal.open&&!document.hidden&&!reduce.matches&&!network?.saveData&&!['slow-2g','2g'].includes(network?.effectiveType);
+function syncPreview(){
+ if(!shouldPlay()){preview.pause();return}
+ if(!preview.hasAttribute('src'))preview.src='media/reel-preview.mp4';
+ preview.muted=true;
+ preview.play().catch(()=>{});
+}
+preview.onplaying=()=>{
+ if(!shouldPlay()){preview.pause();return}
+ preview.classList.add('ready');
+};
+preview.onerror=()=>preview.classList.remove('ready');
+one('.deck').addEventListener('keydown',e=>{
+ if(e.key===' '&&preview.classList.contains('ready')){
+  e.preventDefault();if(preview.paused)syncPreview();else preview.pause();
+ }
+});
+if('IntersectionObserver'  in window){
+ if(location.hash&&location.hash!=='#home')document.documentElement.style.scrollBehavior='auto';
+ new IntersectionObserver(([entry])=>{inView=entry.isIntersecting&&entry.intersectionRatio>=.12;syncPreview()},{threshold:[0,.12]}).observe(preview);
+ window.addEventListener('load',()=>{
+  const start=()=>{
+   document.documentElement.style.removeProperty('scroll-behavior');
+   const rect=preview.getBoundingClientRect();
+   inView=rect.bottom>rect.height*.12&&rect.top<innerHeight-rect.height*.12;
+   initialized=true;syncPreview();
+  };
+  if(window.requestIdleCallback)requestIdleCallback(start,{timeout:1000});else setTimeout(start,180);
+ },{once:true});
+ document.addEventListener('visibilitychange',syncPreview);
+ window.addEventListener('pagehide',()=>preview.pause());
+ window.addEventListener('pageshow',syncPreview);
+ reduce.addEventListener('change',syncPreview);
+ network?.addEventListener?.('change',syncPreview);
+}
+const toggle=open=>{nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Close ×':'Menu ☰'};
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}});
+one('#year').textContent=new Date().getFullYear();
+function legacy(){if(['#long-form','#short-form','#graphics'].includes(location.hash)){history.replaceState(null,'','#work');one('#work').scrollIntoView()}}
+legacy();window.addEventListener('hashchange',legacy);
+all('.tools button').forEach(btn=>btn.onclick=()=>{
+ all('.tools button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+ const filter=btn.textContent;
+ all('article').forEach(c=>{
+  c.hidden=filter==='AI ads'?!c.hasAttribute('data-ai'):filter!=='All'&&filter!==c.dataset.format;
+ });
+ one('#count').textContent=all('article:not([hidden])').length+' ads shown';
+});
+all('[data-key]').forEach(btn=>btn.onclick=()=>{
+ const {key,name,info,yt}=btn.dataset,reel=key==='reel';
+ modal.classList.toggle('cinema',reel);
+ one('#kind').textContent=reel?'Showreel / 00:30':'Behind the edit';
+ one('#title').textContent=name||'DTC ad reel';
+ one('#note').textContent=info||'A 30-second cut of my product demos, creator edits and AI stories.';
+ one('#direct').href=yt?'https://www.youtube.com/watch?v='+yt:'media/'+key+'.mp4';
+ one('#direct').textContent=yt?'View on YouTube ↗':'Open full video ↗';
+ player.onplaying=()=>{track('creative_play',key);player.onplaying=null};
+ player.onended=()=>track('creative_complete',key);
+ preview.pause();
+ player.muted=false;
+ if(player.volume===0)player.volume=1;
+ player.src='media/'+key+'.mp4';player.setAttribute('aria-label',name||'DTC ad reel');
+ modal.showModal();player.play().catch(()=>{});
+});
+one('#close').onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+modal.onclose=()=>{player.pause();player.removeAttribute('src');player.load();syncPreview()};
+const form=one('form'),statusText=one('#notice'),send=one('form button');
+form.onsubmit=async e=>{
+ e.preventDefault();send.disabled=true;statusText.textContent='Sending…';
+ try{
+ const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+ if(!response.ok)throw Error();
+ statusText.textContent='Thanks for getting in touch. I’ll reply by email.';form.reset();track('inquiry_sent','contact');
+ }catch{statusText.textContent='Your message couldn’t be sent. Please use the email link or try again.'}
+ finally{send.disabled=false}
+};
+</script>
+</body></html>
